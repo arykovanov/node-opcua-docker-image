@@ -1,0 +1,26 @@
+{
+  "name": "node-opcua",
+  "version": "2.82.0",
+  "description": "example node-opcua server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/node-opcua/node-opcua.git"
+  },
+  "keywords": [
+    "opcua",
+    "node-opcua"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/node-opcua/node-opcua/issues"
+  },
+  "homepage": "https://github.com/node-opcua/node-opcua#readme",
+  "dependencies": {
+    "node-opcua": "^2.82.0"
+  }
+}
